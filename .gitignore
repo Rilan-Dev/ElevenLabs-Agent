@@ -1,0 +1,7 @@
+﻿# Root gitignore for the repo
+node_modules/
+src/node_modules/
+dist/
+.env
+*.log
+coverage/
